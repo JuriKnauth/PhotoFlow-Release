@@ -2,9 +2,21 @@
 
 Short notes for signed builds in this repository. Detail: `releases/<version>/RELEASE-NOTES.md`.
 
+## 0.9.14 — 2026-12-12
+
+Guest mode catalog and playback, scan toast dedupe, tag and History bulk edits.
+
+## 0.9.13 — 2026-12-11
+
+Startup resume, History UX, tag **P** picker, defaults and F10 menu polish.
+
+## 0.9.12 — 2026-12-11
+
+Library cache resume, multi-backup import queue, theater and options polish.
+
 ## 0.9.11 — 2026-12-10
 
-Search rebuild and color wheel polish, tag playlist UX, Alt+Enter and F10 window mode, Options cleanup, toasts above panels.
+Search rebuild UX, tag playlists, color wheel; Alt+Enter; toast fixes.
 
 ## 0.9.10 — 2026-12-08
 
