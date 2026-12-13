@@ -6,7 +6,7 @@
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
 
-> **Honest status:** The newest signed Windows build is **0.9.15**. Release notes and SHA-256 checksums live under [releases/0.9.15/](releases/0.9.15/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) (draft releases are fine while the repo is private). Public-facing version **1.0.0** is planned for **2026-12-19**; see [releases/1.0.0/README.md](releases/1.0.0/README.md).
+> **Honest status:** The newest signed Windows build is **0.9.16**. Release notes and SHA-256 checksums live under [releases/0.9.16/](releases/0.9.16/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) (draft releases are fine while the repo is private). Public-facing version **1.0.0** is planned for **2026-12-19**; see [releases/1.0.0/README.md](releases/1.0.0/README.md).
 
 ## What is PhotoFlow?
 
@@ -14,7 +14,7 @@ PhotoFlow is a fullscreen photo slideshow for Windows, built for the couch and t
 
 Theater mode fills the screen with your photos, keeps the cursor out of the way, and is meant for an HTPC or a PC hooked to the living-room display. Organize favorites, tags, and guest-safe filters, build playlists, and search by color or text without sending images anywhere.
 
-**Downloads:** [0.9.15](releases/0.9.15/) (December 2026, family/USB). Older signed builds: [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`. **Planned public label:** [1.0.0](releases/1.0.0/) (19 Dec 2026).
+**Downloads:** [0.9.16](releases/0.9.16/) (December 2026, family/USB). Older signed builds: [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`. **Planned public label:** [1.0.0](releases/1.0.0/) (19 Dec 2026).
 
 ## What you can do
 
