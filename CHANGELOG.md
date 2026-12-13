@@ -2,6 +2,10 @@
 
 Short notes for signed builds in this repository. Detail: `releases/<version>/RELEASE-NOTES.md`.
 
+## 0.9.15 — 2026-12-13
+
+Overlay dismiss, pause/resume across panels, F10 Esc during scan, fractional interval, HUD and motion badge polish.
+
 ## 0.9.14 — 2026-12-12
 
 Guest mode catalog and playback, scan toast dedupe, tag and History bulk edits.
