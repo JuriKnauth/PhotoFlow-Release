@@ -25,6 +25,7 @@ Theater mode fills the screen with your photos, keeps the cursor out of the way,
 - **Playlists and smart lists:** Saved searches and custom lists from the main menu; overlap with the main library when you are done.
 - **Organize from the couch:** Favorites, stage delete, **keep** (hide from main rotation), rotate and save JPEGs, guest SFW/NSFW labels, and history panels (Shift+H).
 - **Work backup and replay:** Export your edits to a small `.pfwork.json` file and import on another copy of the same library (Options, Backup); review pending changes before applying.
+- **Index metadata backup (1.0.0):** Export or import offline place names, dates, location cache, and optional stats as `.pfmeta.json` (Options, Backup), with preview before apply.
 - **OLED and TV care:** Optional screen burn protection gently pulses to black during long pauses or holds.
 - **Idle launch:** Start fullscreen after idle time via Windows Task Scheduler (fresh random shuffle; good for a photo frame PC).
 - **Motion:** Paired Live Photo clips, GIF, and standalone video when you want movement, not only stills.

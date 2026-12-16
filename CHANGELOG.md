@@ -32,4 +32,4 @@ Dominant-color search (F7), Colors index schema v7, smart playlist session for s
 
 ## 1.0.0 — 2026-12-19 (planned)
 
-First public GitHub release label; zip asset on release day.
+First public GitHub release label; zip asset on release day. Index metadata backup (`.pfmeta.json`), Search (F7) polish, offline index place policy aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
