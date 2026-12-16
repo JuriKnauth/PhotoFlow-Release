@@ -2,26 +2,25 @@
 
 Release date: **2026-12-19** (Europe/Berlin)
 
-First **public** release on GitHub under [JuriKnauth/PhotoFlow-Release](https://github.com/JuriKnauth/PhotoFlow-Release). Marketing version **1.0.0**; integration tryout built from the dev repo (successor to 0.9.18 gift-line patches).
+First **public** label on [JuriKnauth/PhotoFlow-Release](https://github.com/JuriKnauth/PhotoFlow-Release). This signed build carries the gift-line work after 0.9.18: couch theater, color and tag search, playlists, guest filters, work backup, and a new way to move search index metadata between PCs.
 
 - **File:** `PhotoFlow-1.0.0-win-x64.zip`
 - **Download URL:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip
 
 ## Highlights
 
-- **Backup, index metadata:** **Options > Backup** exports and imports offline place names, dates, location cache, and optional library stats as `.pfmeta.json` (separate from work replay `.pfwork.json`). Preview before apply; library scan roots must match.
-- **Options:** Backup tab shows localized row labels for export/import work, index metadata, and journal slice.
-- **Search (F7):** **Reset all** clears filters; tag filter checkbox popup with nested dismiss; stretched results grid; vertical alignment of fields and rows; loading dots as soon as search opens.
-- **Search, places:** Continent and country filters align with History Stats rollups (including common US aliases).
-- **Search index, places (offline):** Index rebuild and Stats resolve stay offline-only; playback geocode and per-photo HUD upgrade unchanged when enabled.
-- **History:** Journal list grids use full tab height; Stats file-type subtitle and popups simplified; manual-edits filter labels completed in en/de.
-- **Theater and search (baseline):** Fullscreen couch slideshow, dominant-color search, tag playlists, guest filters, multi-monitor theater, work backup replay, signed Windows build (publisher **PhotoFlow-Public**).
+**Index metadata backup.** If you already use work replay (`.pfwork.json`), add `.pfmeta.json` from **Options**, **Backup**: offline place names, dates, location cache, and optional library stats. Preview before apply, and use the same library scan roots on both sides.
 
-## Package (at release)
+**Backup tab.** Export and import rows are labeled clearly in English and German (work, index metadata, journal slice).
 
-- **File:** `PhotoFlow-1.0.0-win-x64.zip` (self-contained win-x64, signed)
-- **Integrity:** `SHA256SUMS.txt` will be added in this folder after the signed zip is built and uploaded (no zip in git yet).
+**Search (F7).** **Reset all** clears filters. Tag filters use a checkbox popup that dismisses when you click outside nested areas. The results grid stretches with the panel, controls line up, and the loading indicator appears as soon as search opens. Place filters match History **Stats** rollups, including common US aliases. Index rebuild and Stats resolve stay offline; playback geocode and HUD place upgrade on the current photo still work when enabled.
 
-## Until release day
+**History.** Journal lists use full tab height; **Stats** subtitles and file-type popups are simpler; manual-edits filters are complete in en/de.
 
-The newest signed build in this repo is **0.9.17** ([../0.9.17/](../0.9.17/)). Use it for family or USB copies until the 1.0.0 GitHub Release is published.
+**Everything you expect from recent builds:** Fullscreen theater, dominant-color search, tag playlists, multi-monitor options, signed Windows install (publisher **PhotoFlow-Public**).
+
+## Package
+
+- **File:** `PhotoFlow-1.0.0-win-x64.zip` (self-contained win-x64, signed, about 130 MB)
+- **Integrity:** Compare the zip to `SHA256SUMS.txt` in this folder before you install
+- **GitHub asset path (when published):** `releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip`

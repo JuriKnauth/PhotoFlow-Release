@@ -6,7 +6,7 @@
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
 
-> **Honest status:** The newest signed Windows build is **0.9.17**. Release notes and SHA-256 checksums live under [releases/0.9.17/](releases/0.9.17/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) (draft releases are fine while the repo is private). Public-facing version **1.0.0** is planned for **2026-12-19**; see [releases/1.0.0/README.md](releases/1.0.0/README.md).
+> **Honest status:** The newest signed Windows build is **1.0.0**. Release notes and SHA-256 checksums live under [releases/1.0.0/](releases/1.0.0/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) when the **v1.0.0** release is published (URLs below match the planned asset). Until then, the signed bytes are in this repo under `releases/1.0.0/`.
 
 ## What is PhotoFlow?
 
@@ -14,7 +14,7 @@ PhotoFlow is a fullscreen photo slideshow for Windows, built for the couch and t
 
 Theater mode fills the screen with your photos, keeps the cursor out of the way, and is meant for an HTPC or a PC hooked to the living-room display. Organize favorites, tags, and guest-safe filters, build playlists, and search by color or text without sending images anywhere.
 
-**Downloads:** [0.9.17](releases/0.9.17/) (December 2026, family/USB). Older signed builds: [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`. **Planned public label:** [1.0.0](releases/1.0.0/) (19 Dec 2026).
+**Downloads:** [1.0.0](releases/1.0.0/) (December 2026, public label). Older signed builds: [0.9.17](releases/0.9.17/), [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`.
 
 ## What you can do
 
@@ -41,33 +41,28 @@ Theater mode fills the screen with your photos, keeps the cursor out of the way,
 
 ## Download for Windows
 
-### 1.0.0 (public, from 19 December 2026)
+### 1.0.0 (current signed build)
 
-When the GitHub Release is published:
-
-- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.0.0-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip)
+- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.0.0-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip) (about 130 MB, self-contained, no separate .NET install)
 - **Release notes:** [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md)
-
-SHA-256 will be listed in `releases/1.0.0/SHA256SUMS.txt` after build day.
-
-### 0.9.17 (current signed build)
-
-For USB or early family copies until 1.0.0 is published:
-
-- **Windows 10 or 11 (64-bit):** [PhotoFlow-0.9.17-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.17/PhotoFlow-0.9.17-win-x64.zip) (about 130 MB, self-contained, no separate .NET install)
 - **All releases:** [github.com/JuriKnauth/PhotoFlow-Release/releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases)
 
-#### Verify the 0.9.17 download
+#### Verify the 1.0.0 download
 
-The expected SHA-256 for `PhotoFlow-0.9.17-win-x64.zip` is in [releases/0.9.17/SHA256SUMS.txt](releases/0.9.17/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
+The expected SHA-256 for `PhotoFlow-1.0.0-win-x64.zip` is in [releases/1.0.0/SHA256SUMS.txt](releases/1.0.0/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
 
 ```powershell
-Get-FileHash .\PhotoFlow-0.9.17-win-x64.zip -Algorithm SHA256
+Get-FileHash .\PhotoFlow-1.0.0-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the hash to the line in `SHA256SUMS.txt` (the long hex string before the filename).
 
-**Release notes for 0.9.17:** [releases/0.9.17/RELEASE-NOTES.md](releases/0.9.17/RELEASE-NOTES.md)
+### 0.9.17 (previous signed build)
+
+For USB copies that still track the last 0.9.x gift line:
+
+- **Windows 10 or 11 (64-bit):** [PhotoFlow-0.9.17-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.17/PhotoFlow-0.9.17-win-x64.zip)
+- **Checksum and notes:** [releases/0.9.17/](releases/0.9.17/)
 
 ### Older signed builds
 

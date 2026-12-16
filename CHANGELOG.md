@@ -30,6 +30,6 @@ Search rebuild UX, tag playlists, color wheel; Alt+Enter; toast fixes.
 
 Dominant-color search (F7), Colors index schema v7, smart playlist session for saved color searches.
 
-## 1.0.0 — 2026-12-19 (planned)
+## 1.0.0 — 2026-12-19
 
-First public GitHub release label; zip asset on release day. Index metadata backup (`.pfmeta.json`), Search (F7) polish, offline index place policy aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
+First public GitHub release label; signed zip in `releases/1.0.0/`. Index metadata backup (`.pfmeta.json`), Backup tab labels, Search (F7) polish, offline index places aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
