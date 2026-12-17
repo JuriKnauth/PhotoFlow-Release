@@ -6,7 +6,7 @@
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
 
-> **Honest status:** The newest signed Windows build is **1.0.0**. Release notes and SHA-256 checksums live under [releases/1.0.0/](releases/1.0.0/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) when the **v1.0.0** release is published (URLs below match the planned asset). Until then, the signed bytes are in this repo under `releases/1.0.0/`.
+> **Honest status:** The newest signed Windows build is **1.0.0**. Release notes and SHA-256 checksums live under [releases/1.0.0/](releases/1.0.0/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) when the **v1.0.0** release is published (URLs below match the planned asset). Until then, keep the signed zip beside `releases/1.0.0/` on your release machine; large zips are not committed to git.
 
 ## What is PhotoFlow?
 
