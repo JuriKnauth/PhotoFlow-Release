@@ -4,7 +4,7 @@ Short notes for signed builds in this repository. Detail: `releases/<version>/RE
 
 ## 1.0.0 — 2026-12-19
 
-First public GitHub release label; signed zip on disk beside `releases/1.0.0/` (not in git). Index metadata backup (`.pfmeta.json`), Backup tab labels, Search (F7) polish, offline index places aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
+Index metadata backup (`.pfmeta.json`), Backup tab labels, Search (F7) polish, offline index places aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
 
 ## 0.9.16 — 2026-12-13
 
