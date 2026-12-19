@@ -1,12 +1,10 @@
 ﻿# PhotoFlow
 
-**Public release 1.0.0:** planned **19 December 2026**  
+**Public release 1.0.0:** **19 December 2026**  
 **This repository:** https://github.com/JuriKnauth/PhotoFlow-Release  
 **Download when live:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
-
-> **Honest status:** The newest signed Windows build is **1.0.0**. Release notes and SHA-256 checksums live under [releases/1.0.0/](releases/1.0.0/). Download the zip from [GitHub Releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases) when the **v1.0.0** release is published (URLs below match the planned asset). Until then, keep the signed zip beside `releases/1.0.0/` on your release machine; large zips are not committed to git.
 
 ## What is PhotoFlow?
 
@@ -56,25 +54,6 @@ Get-FileHash .\PhotoFlow-1.0.0-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the hash to the line in `SHA256SUMS.txt` (the long hex string before the filename).
-
-### 0.9.17 (previous signed build)
-
-For USB copies that still track the last 0.9.x gift line:
-
-- **Windows 10 or 11 (64-bit):** [PhotoFlow-0.9.17-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.17/PhotoFlow-0.9.17-win-x64.zip)
-- **Checksum and notes:** [releases/0.9.17/](releases/0.9.17/)
-
-### Older signed builds
-
-| Version | Zip (GitHub Release) | Checksum and notes |
-|---------|------------------------|--------------------|
-| 0.9.16 | [PhotoFlow-0.9.16-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.16/PhotoFlow-0.9.16-win-x64.zip) | [releases/0.9.16/](releases/0.9.16/) |
-| 0.9.15 | [PhotoFlow-0.9.15-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.15/PhotoFlow-0.9.15-win-x64.zip) | [releases/0.9.15/](releases/0.9.15/) |
-| 0.9.14 | [PhotoFlow-0.9.14-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.14/PhotoFlow-0.9.14-win-x64.zip) | [releases/0.9.14/](releases/0.9.14/) |
-| 0.9.13 | [PhotoFlow-0.9.13-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.13/PhotoFlow-0.9.13-win-x64.zip) | [releases/0.9.13/](releases/0.9.13/) |
-| 0.9.12 | [PhotoFlow-0.9.12-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.12/PhotoFlow-0.9.12-win-x64.zip) | [releases/0.9.12/](releases/0.9.12/) |
-| 0.9.11 | [PhotoFlow-0.9.11-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.11/PhotoFlow-0.9.11-win-x64.zip) | [releases/0.9.11/](releases/0.9.11/) |
-| 0.9.10 | [PhotoFlow-0.9.10-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v0.9.10/PhotoFlow-0.9.10-win-x64.zip) | [releases/0.9.10/](releases/0.9.10/) |
 
 ## Install
 
