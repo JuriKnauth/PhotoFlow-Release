@@ -1,8 +1,8 @@
 ﻿# PhotoFlow
 
-**Public release 1.0.0:** **19 December 2026**  
+**Newest signed build:** **1.1.1** (December 2026)  
 **This repository:** https://github.com/JuriKnauth/PhotoFlow-Release  
-**Download when live:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip
+**Download:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.1.1/PhotoFlow-1.1.1-win-x64.zip
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
 
@@ -12,7 +12,7 @@ PhotoFlow is a fullscreen photo slideshow for Windows, built for the couch and t
 
 Theater mode fills the screen with your photos, keeps the cursor out of the way, and is meant for an HTPC or a PC hooked to the living-room display. Organize favorites, tags, and guest-safe filters, build playlists, and search by color or text without sending images anywhere.
 
-**Downloads:** [1.0.0](releases/1.0.0/) (December 2026, public label). Older signed builds: [0.9.17](releases/0.9.17/), [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`.
+**Downloads:** [1.1.1](releases/1.1.1/) (December 2026). Previous signed builds: [1.0.0](releases/1.0.0/), [0.9.17](releases/0.9.17/), [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`.
 
 ## What you can do
 
@@ -39,25 +39,25 @@ Theater mode fills the screen with your photos, keeps the cursor out of the way,
 
 ## Download for Windows
 
-### 1.0.0 (current signed build)
+### 1.1.1 (current signed build)
 
-- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.0.0-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.0.0/PhotoFlow-1.0.0-win-x64.zip) (about 130 MB, self-contained, no separate .NET install)
-- **Release notes:** [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md)
+- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.1.1-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.1.1/PhotoFlow-1.1.1-win-x64.zip) (about 131 MB, self-contained, no separate .NET install)
+- **Release notes:** [releases/1.1.1/RELEASE-NOTES.md](releases/1.1.1/RELEASE-NOTES.md)
 - **All releases:** [github.com/JuriKnauth/PhotoFlow-Release/releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases)
 
-#### Verify the 1.0.0 download
+#### Verify the 1.1.1 download
 
-The expected SHA-256 for `PhotoFlow-1.0.0-win-x64.zip` is in [releases/1.0.0/SHA256SUMS.txt](releases/1.0.0/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
+The expected SHA-256 for `PhotoFlow-1.1.1-win-x64.zip` is in [releases/1.1.1/SHA256SUMS.txt](releases/1.1.1/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
 
 ```powershell
-Get-FileHash .\PhotoFlow-1.0.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\PhotoFlow-1.1.1-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the hash to the line in `SHA256SUMS.txt` (the long hex string before the filename).
 
 ## Install
 
-1. Download the zip and extract it anywhere you like, for example `Downloads\PhotoFlow-1.0.0` or `Downloads\PhotoFlow-0.9.15`.
+1. Download the zip and extract it anywhere you like, for example `Downloads\PhotoFlow-1.1.1` or `Downloads\PhotoFlow-1.0.0`.
 2. Run **Install-Gift.cmd** at the top of the extracted folder. It copies PhotoFlow to `%LocalAppData%\Programs\PhotoFlow` and adds a Desktop shortcut. You can also run **PhotoFlow\PhotoFlow.exe** directly without installing.
 3. On first launch, set your photo library path in **Options**, or edit `%AppData%\PhotoFlow\config.json` after the app has started once.
 

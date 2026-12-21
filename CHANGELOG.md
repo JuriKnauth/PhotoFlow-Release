@@ -2,6 +2,10 @@
 
 Short notes for signed builds in this repository. Detail: `releases/<version>/RELEASE-NOTES.md`.
 
+## 1.1.1 (2026-12-21)
+
+Playback state in **state.pfs**, compact guest filters, empty-library **Pictures** default, confirm before heavy scans, debounced heavy buttons, Options close without F10 flash. Detail: [releases/1.1.1/RELEASE-NOTES.md](releases/1.1.1/RELEASE-NOTES.md).
+
 ## 1.0.0 — 2026-12-19
 
 Index metadata backup (`.pfmeta.json`), Backup tab labels, Search (F7) polish, offline index places aligned with History Stats. Detail: [releases/1.0.0/RELEASE-NOTES.md](releases/1.0.0/RELEASE-NOTES.md).
