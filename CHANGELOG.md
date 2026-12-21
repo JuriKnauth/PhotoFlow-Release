@@ -2,6 +2,10 @@
 
 Short notes for signed builds in this repository. Detail: `releases/<version>/RELEASE-NOTES.md`.
 
+## 1.1.2 (2026-12-21)
+
+Lossless JPEG rotate (full frame, motion photos), search-thumbs prune after index rebuild or reset, 12k cap. Detail: [releases/1.1.2/RELEASE-NOTES.md](releases/1.1.2/RELEASE-NOTES.md).
+
 ## 1.1.1 (2026-12-21)
 
 Playback state in **state.pfs**, compact guest filters, empty-library **Pictures** default, confirm before heavy scans, debounced heavy buttons, Options close without F10 flash. Detail: [releases/1.1.1/RELEASE-NOTES.md](releases/1.1.1/RELEASE-NOTES.md).
