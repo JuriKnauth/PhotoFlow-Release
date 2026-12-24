@@ -2,6 +2,10 @@
 
 Short notes for signed builds in this repository. Detail: `releases/<version>/RELEASE-NOTES.md`.
 
+## 1.3.2 (2026-12-24)
+
+History and Options tab loading toasts, Deleted History freeze fix, hybrid duplicate preview and lazy tabs, local caching, UI background threading. Detail: [releases/1.3.2/RELEASE-NOTES.md](releases/1.3.2/RELEASE-NOTES.md).
+
 ## 1.1.2 (2026-12-21)
 
 Lossless JPEG rotate (full frame, motion photos), search-thumbs prune after index rebuild or reset, 12k cap. Detail: [releases/1.1.2/RELEASE-NOTES.md](releases/1.1.2/RELEASE-NOTES.md).
