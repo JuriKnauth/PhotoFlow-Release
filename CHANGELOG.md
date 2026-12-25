@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.3** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.4** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.4 (2026-12-25)
+
+**Shift+M** / **Shift+O** mute and duck hotkeys with toasts; cold start no longer clobbers overlay startup prefs (info overlay, quiz, position, guest, smart info). Detail: [releases/1.3.4/RELEASE-NOTES.md](releases/1.3.4/RELEASE-NOTES.md).
 
 ## 1.3.3 (2026-12-25)
 
