@@ -1,8 +1,8 @@
 ﻿# PhotoFlow
 
-**Newest signed build:** **1.1.2** (December 2026)  
+**Newest signed build:** **1.3.4** (December 2026)  
 **This repository:** https://github.com/JuriKnauth/PhotoFlow-Release  
-**Download:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.1.2/PhotoFlow-1.1.2-win-x64.zip
+**Download:** https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.3.4/PhotoFlow-1.3.4-win-x64.zip
 
 Signed Windows builds and release notes live here. Application source and issues: [github.com/juriknauth/PhotoFlow](https://github.com/juriknauth/PhotoFlow).
 
@@ -12,7 +12,7 @@ PhotoFlow is a fullscreen photo slideshow for Windows, built for the couch and t
 
 Theater mode fills the screen with your photos, keeps the cursor out of the way, and is meant for an HTPC or a PC hooked to the living-room display. Organize favorites, tags, and guest-safe filters, build playlists, and search by color or text without sending images anywhere.
 
-**Downloads:** [1.1.2](releases/1.1.2/) (December 2026). Previous signed builds: [1.1.1](releases/1.1.1/), [1.0.0](releases/1.0.0/), [0.9.17](releases/0.9.17/), [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`.
+**Downloads:** [1.3.4](releases/1.3.4/) (December 2026). Previous signed builds: [1.3.3](releases/1.3.3/), [1.3.2](releases/1.3.2/), [1.1.2](releases/1.1.2/), [1.1.1](releases/1.1.1/), [1.0.0](releases/1.0.0/), [0.9.17](releases/0.9.17/), [0.9.16](releases/0.9.16/), [0.9.15](releases/0.9.15/), [0.9.14](releases/0.9.14/), [0.9.13](releases/0.9.13/), [0.9.12](releases/0.9.12/), [0.9.11](releases/0.9.11/), [0.9.10](releases/0.9.10/). Zip files are large GitHub Release assets (about 130 MB each); checksums and notes are always in this repo under `releases/<version>/`.
 
 ## What you can do
 
@@ -39,18 +39,18 @@ Theater mode fills the screen with your photos, keeps the cursor out of the way,
 
 ## Download for Windows
 
-### 1.1.2 (current signed build)
+### 1.3.4 (current signed build)
 
-- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.1.2-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.1.2/PhotoFlow-1.1.2-win-x64.zip) (about 131 MB, self-contained, no separate .NET install)
-- **Release notes:** [releases/1.1.2/RELEASE-NOTES.md](releases/1.1.2/RELEASE-NOTES.md)
+- **Windows 10 or 11 (64-bit):** [PhotoFlow-1.3.4-win-x64.zip](https://github.com/JuriKnauth/PhotoFlow-Release/releases/download/v1.3.4/PhotoFlow-1.3.4-win-x64.zip) (about 131 MB, self-contained, no separate .NET install)
+- **Release notes:** [releases/1.3.4/RELEASE-NOTES.md](releases/1.3.4/RELEASE-NOTES.md)
 - **All releases:** [github.com/JuriKnauth/PhotoFlow-Release/releases](https://github.com/JuriKnauth/PhotoFlow-Release/releases)
 
-#### Verify the 1.1.2 download
+#### Verify the 1.3.4 download
 
-The expected SHA-256 for `PhotoFlow-1.1.2-win-x64.zip` is in [releases/1.1.2/SHA256SUMS.txt](releases/1.1.2/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
+The expected SHA-256 for `PhotoFlow-1.3.4-win-x64.zip` is in [releases/1.3.4/SHA256SUMS.txt](releases/1.3.4/SHA256SUMS.txt). From PowerShell in the folder where you saved the zip:
 
 ```powershell
-Get-FileHash .\PhotoFlow-1.1.2-win-x64.zip -Algorithm SHA256
+Get-FileHash .\PhotoFlow-1.3.4-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the hash to the line in `SHA256SUMS.txt` (the long hex string before the filename).
