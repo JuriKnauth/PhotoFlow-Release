@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.4** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.5** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.5 (2026-12-26)
+
+Startup heavy-scan confirm fix; skip AppleDouble `._*` at scan; hub folders and roaming PFLO defaults; Options reshuffle/trim/close-only config and faster open/shutdown; idle Task Scheduler registration for spaced paths. Detail: [releases/1.3.5/RELEASE-NOTES.md](releases/1.3.5/RELEASE-NOTES.md).
 
 ## 1.3.4 (2026-12-25)
 
