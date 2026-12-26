@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.5** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.7** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.7 (2026-12-27)
+
+Help **About** **Check for updates** (PhotoFlow-Release `latest.json`); inherits **1.3.6** safe metadata reads. Detail: [releases/1.3.7/RELEASE-NOTES.md](releases/1.3.7/RELEASE-NOTES.md).
 
 ## 1.3.5 (2026-12-26)
 
