@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.8** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.10** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.10 (2026-12-29)
+
+In-app **Run updater**; gift zip ships **Update-PhotoFlow** under `scripts\`; Help Legal trusted-sources note; operational error toasts also log to **error.log**. Inherits **1.3.8** standalone updater and **1.3.7** check-for-updates. Detail: [releases/1.3.10/RELEASE-NOTES.md](releases/1.3.10/RELEASE-NOTES.md).
 
 ## 1.3.8 (2026-12-28)
 
