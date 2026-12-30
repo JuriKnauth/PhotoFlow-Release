@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.10** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.11** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.11 (2026-12-30)
+
+**F10** main menu layout on TV / high DPI during background rescan; Help and Options scroll tabs resync after UI scale or overlay font changes. Inherits **1.3.10** in-app updater and gift zip scripts. Detail: [releases/1.3.11/RELEASE-NOTES.md](releases/1.3.11/RELEASE-NOTES.md).
 
 ## 1.3.10 (2026-12-29)
 
