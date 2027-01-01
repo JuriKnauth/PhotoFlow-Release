@@ -1,6 +1,10 @@
 ﻿# Changelog
 
-User-facing history for signed builds in this repository ( **1.0.0** through **1.3.11** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+User-facing history for signed builds in this repository ( **1.0.0** through **1.3.13** ). Per-release detail: `releases/<version>/RELEASE-NOTES.md`.
+
+## 1.3.13 (2027-01-01)
+
+Idle launch auto-confirms library scan; **Register-IdleLaunch.cmd** in the gift zip; per-monitor DPI overlay layout. Inherits **1.3.11** TV / high-DPI F10 menu fixes. Detail: [releases/1.3.13/RELEASE-NOTES.md](releases/1.3.13/RELEASE-NOTES.md).
 
 ## 1.3.11 (2026-12-30)
 
